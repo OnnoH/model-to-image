@@ -28,7 +28,7 @@ jobs:
       # npm may defer dependency install scripts, so fetch the browser
       # puppeteer needs explicitly
       - name: Cache puppeteer browsers
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/puppeteer
           key: puppeteer-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
